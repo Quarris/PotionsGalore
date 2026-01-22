@@ -1,0 +1,22 @@
+{
+    "Group": "${plugin_group}",
+    "Name": "${plugin_name}",
+    "Version": "${plugin_version}",
+    "Description": "${plugin_description}",
+    "Authors": [
+        {
+            "Name": "${plugin_author}"
+        }
+    ],
+    "Website": "${plugin_website}",
+    "ServerVersion": "${plugin_server_version}",
+    "Dependencies": {
+        
+    },
+    "OptionalDependencies": {
+        
+    },
+    "DisabledByDefault": false,
+    "Main": "${plugin_entrypoint}",
+    "IncludesAssetPack": ${plugin_includes_pack}
+}

@@ -1,0 +1,8 @@
+# ===== Items =====
+
+items.Potion_Speed_Small.name = Small Potion of Speed
+items.Potion_Speed_Small.description = Grants 25% speed boost for 2 minutes
+items.Potion_Speed.name = Potion of Speed
+items.Potion_Speed.description = Grants 50% speed boost for 2 minutes
+items.Potion_Speed_Large.name = Large Potion of Speed
+items.Potion_Speed_Large.description = Grants 100% speed boost for 2 minutes
